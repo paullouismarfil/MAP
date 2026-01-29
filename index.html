@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Free WiFi Access</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #11998e, #38ef7d);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      background: #fff;
+      width: 340px;
+      padding: 30px;
+      border-radius: 22px;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(0,0,0,.25);
+    }
+
+    .wifi {
+      font-size: 48px;
+    }
+
+    h1 {
+      margin: 10px 0;
+      color: #222;
+      letter-spacing: 1px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    #qrcode {
+      margin: 20px 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="wifi"></div>
+    <h1>PAUL FREE WIFI</h1>
+    <p>Scan to access internet</p>
+
+    <div id="qrcode"></div>
+
+    <div class="note">
+      Libre na magrereklamo kapa? HAHAHA
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+
+  <script>
+    new QRCode(document.getElementById("qrcode"), {
+      text: "https://paullouismarfil.github.io/MAP/image.html",
+      width: 200,
+      height: 200
+    });
+  </script>
+
+</body>
+</html>
